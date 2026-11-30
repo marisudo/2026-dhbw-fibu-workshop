@@ -39,6 +39,7 @@ Sie erstellen für dieses Mandat mit Hilfe einer KI (Claude Code oder Codex):
 2. **Eine Gewinn- und Verlustrechnung** für 2026.
 3. **Eine grafische Auswertung** der Zahlen, die Sie einem Mandanten vorlegen können.
 4. **Ein Mandantenschreiben** mit allen Auffälligkeiten, Beanstandungen und Rückfragen.
+5. **Eine kurze Analyse der fertigen FIBU**, die Ihre Prüfungen, das vorläufige Ergebnis und seine Grenzen erläutert.
 
 Am Ende präsentiert jede Gruppe **5 Minuten** ihre Zahlen.
 
@@ -89,7 +90,7 @@ Bewährte Rollen für die vier Plätze:
 |---|---|
 | **Kontierer** | Regelwerk, Kontenzuordnung, Buchungssätze |
 | **Prüfer** | Stichproben, Abstimmung, Soll = Haben, Plausibilität |
-| **Auswerter** | G&V, Kennzahlen, grafische Darstellung |
+| **Auswerter** | G&V, Kennzahlen, grafische Darstellung und FIBU-Analyse |
 | **Berater** | Auffälligkeiten, Mandantenschreiben, Präsentation |
 
 ---
@@ -185,7 +186,7 @@ Legen Sie diese Werte in einer Datei `kennzahlen.md` ab und nennen Sie sie in de
 
 ## 5. Ihre Abgabe
 
-Vier Dateien in Ihrem Gruppenordner:
+Sechs Pflichtdateien und eine empfohlene Datei im Gruppenordner.
 
 | Datei | Inhalt | Priorität |
 |---|---|---|
@@ -194,6 +195,7 @@ Vier Dateien in Ihrem Gruppenordner:
 | `auswertung.html` | Grafische Aufbereitung für den Mandanten | **Pflicht** |
 | `mandantenschreiben.md` | Auffälligkeiten, Beanstandungen, Rückfragen | **Pflicht** |
 | `kennzahlen.md` | Die acht Zahlen aus 4.3 | **Pflicht** |
+| `fibu-analyse.md` | Abstimmung der fertigen FIBU, Ergebnistreiber und offene Punkte | **Pflicht** |
 | `regelwerk.md` | Ihre Kontierungsregeln mit `regel_id` | Empfohlen |
 
 ### Zum Mandantenschreiben
@@ -204,6 +206,14 @@ Schreiben Sie es so, wie Sie es einem echten Mandanten schicken würden. Kein Fa
 - **Warum ist das ein Problem?** (Rechtsnorm, wenn einschlägig)
 - **Was bedeutet das in Euro?** (Auswirkung beziffern, wenn möglich)
 - **Was brauchen wir von Ihnen?** (konkrete Handlungsaufforderung)
+
+### Zur FIBU-Analyse
+
+Analysieren Sie Ihre fertige Buchführung auf etwa einer halben Seite. Belegen Sie Ihre Aussagen mit Zahlen aus dem Journal, der GuV oder den Kennzahlen.
+
+- **Vollständigkeit und Abstimmung.** Gleichen Sie den Belegbestand mit den bearbeiteten, offenen und beanstandeten Belegen ab. Halten Sie fest, ob Soll und Haben je Buchungssatz übereinstimmen und ob GuV und Umsatzsteuer-Zahllast mit dem Journal übereinstimmen.
+- **Ergebnis und Ursachen.** Erläutern Sie, welche Erlös- und Aufwandspositionen das vorläufige Ergebnis am stärksten beeinflussen und was daran auffällt.
+- **Offene Punkte und Auswirkungen.** Benennen Sie fehlende Informationen oder ungeklärte Sachverhalte. Beziffern Sie deren mögliche Auswirkungen auf Ergebnis, Umsatzsteuer oder offene Posten, soweit die Belege das zulassen. Halten Sie fest, welche Angaben Sie für eine belastbarere Aussage noch brauchen.
 
 ### Zur grafischen Auswertung
 
@@ -218,7 +228,7 @@ Der Mandant ist Schreiner, kein Bilanzbuchhalter. Er will auf einen Blick sehen,
 | **0:00 – 0:10** | Briefing durch den Dozenten |
 | **0:10 – 0:20** | **Sichtung.** Bestand erkunden, Regelwerk festlegen. Noch nicht buchen. |
 | **0:20 – 0:50** | **Buchen.** Journal erzeugen, Stichproben prüfen, Sonderfälle klären. |
-| **0:50 – 1:05** | **Auswerten.** G&V, Kennzahlen, Grafik. |
+| **0:50 – 1:05** | **Auswerten.** G&V, Kennzahlen, Grafik und FIBU-Analyse. |
 | **1:05 – 1:10** | **Mandantenschreiben** finalisieren, Präsentation abstimmen. |
 | **1:10 – 1:30** | **Präsentationen** — 3 × 5 Minuten + Diskussion |
 
@@ -230,7 +240,7 @@ Ab 0:50 laufen Auswertung und Mandantenschreiben **parallel** — Sie sind zu vi
 
 Bringen Sie mit:
 
-1. **Ihre acht Zahlen** (Abschnitt 4.3)
+1. **Ihre acht Zahlen** (Abschnitt 4.3) und eine zentrale Erkenntnis aus Ihrer FIBU-Analyse
 2. **Ihre Grafik** — eine Ansicht, die Sie erklären können
 3. **Ihre drei wichtigsten Auffälligkeiten** — mit Auswirkung in Euro
 4. **Eine Sache, bei der die KI Sie in die Irre geführt hat** — und wie Sie es gemerkt haben
@@ -266,7 +276,7 @@ Eine zweite Kür-Frage, falls Sie sie sich stellen: Ihr vorläufiges Ergebnis wi
 | **Nachvollziehbarkeit** — ist jede Buchung belegt und begründet? | 30 % |
 | **Fachliche Richtigkeit** — stimmen Kontierung, USt-Behandlung, G&V? | 25 % |
 | **Auffälligkeiten** — wie viele gefunden, wie sauber gewürdigt? | 25 % |
-| **Aufbereitung** — sind Grafik und Mandantenschreiben brauchbar? | 10 % |
+| **Aufbereitung** — sind Grafik, FIBU-Analyse und Mandantenschreiben verständlich und brauchbar? | 10 % |
 | **Umgang mit der KI** — geprüft und widersprochen oder durchgewinkt? | 10 % |
 
 **Nicht bewertet wird:** wie hübsch Ihr Code ist, wie viele Belege Sie geschafft haben, wie schnell Sie waren.
