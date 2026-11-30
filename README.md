@@ -2,7 +2,7 @@
 
 Unterlagen für den Workshop **KI-gestützte Buchführung** an der DHBW Villingen-Schwenningen.
 
-Sie übernehmen ein neues Mandat: eine Küchenschreinerei, Geschäftsjahr 2026, 271 Belege, nichts gebucht. In 90 Minuten erstellen Sie mit Hilfe einer KI ein Buchungsjournal, eine Gewinn- und Verlustrechnung, eine grafische Auswertung und ein Mandantenschreiben.
+Sie übernehmen ein neues Mandat: eine Küchenschreinerei, Geschäftsjahr 2026, 271 Belege, nichts gebucht. In 90 Minuten erstellen Sie mit Hilfe einer KI ein Buchungsjournal, eine Gewinn- und Verlustrechnung, eine grafische Auswertung, ein Mandantenschreiben und eine kurze Analyse der fertigen FIBU.
 
 ---
 
